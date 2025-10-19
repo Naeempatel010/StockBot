@@ -17,6 +17,12 @@ apscheduler>=3.10.0
 
 # MCP (Model Context Protocol) dependencies
 mcp>=1.0.0
+
+# LLM Provider Dependencies
+openai>=1.0.0
+anthropic>=0.7.0
+google-generativeai>=0.3.0
+aiohttp>=3.8.0
 mcp-server-stdio>=1.0.0
 
 # Development dependencies

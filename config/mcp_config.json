@@ -62,6 +62,21 @@
         "get_quality_summary",
         "search_quality_assessments"
       ]
+    },
+    "llm-agent": {
+      "command": "python",
+      "args": ["mcp_servers/llm_agent_mcp.py"],
+      "description": "Natural language processing and AI-powered analysis",
+      "capabilities": [
+        "chat",
+        "analyze_sentiment",
+        "generate_investment_advice",
+        "get_conversation_history",
+        "update_llm_config",
+        "get_available_providers",
+        "get_provider_config",
+        "test_llm_connection"
+      ]
     }
   },
   "serverSettings": {

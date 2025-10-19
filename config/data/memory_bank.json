@@ -1,0 +1,253 @@
+{
+  "memories": {
+    "ec7eb652-0a07-4e9a-9910-a0a43a9f0b26": {
+      "id": "ec7eb652-0a07-4e9a-9910-a0a43a9f0b26",
+      "agent_id": "llm-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "LLM Conversation: general_query",
+      "content": {
+        "content": "Test LLM response for memory bank integration",
+        "provider": "openai",
+        "model": "gpt-4",
+        "conversation_type": "general_query",
+        "user_id": "test_user",
+        "timestamp": "2025-10-18T18:27:44.382553",
+        "tokens_used": null,
+        "cost": null,
+        "confidence": null,
+        "metadata": {}
+      },
+      "tags": [
+        "llm_conversation",
+        "general_query",
+        "openai"
+      ],
+      "created_at": "2025-10-18T18:27:44.382591",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "12bb75a9-f814-4bb5-9394-4ecfcb397ed2": {
+      "id": "12bb75a9-f814-4bb5-9394-4ecfcb397ed2",
+      "agent_id": "user-agent",
+      "memory_type": "user_profile",
+      "priority": "high",
+      "user_id": "demo_user_001",
+      "title": "User Profile: Demo User",
+      "content": {
+        "user_id": "demo_user_001",
+        "name": "Demo User",
+        "age": 30,
+        "income": 75000.0,
+        "risk_level": "moderate",
+        "experience_level": "intermediate",
+        "investment_goals": [
+          "retirement",
+          "wealth_building"
+        ],
+        "time_horizon_years": 25,
+        "portfolio_value": 50000.0,
+        "monthly_investment": 1000.0,
+        "current_holdings": [],
+        "constraints": {
+          "max_single_stock_weight": 0.1,
+          "min_diversification_stocks": 5,
+          "max_sector_weight": 0.3,
+          "exclude_sectors": [],
+          "exclude_stocks": [],
+          "max_portfolio_volatility": null
+        },
+        "created_at": "2025-10-18 18:28:07.061926",
+        "updated_at": "2025-10-18 18:28:07.061927"
+      },
+      "tags": [
+        "user_profile",
+        "moderate",
+        "intermediate"
+      ],
+      "created_at": "2025-10-18T18:28:07.062373",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "e590f780-e3ac-4010-8efd-3b738f4b83b6": {
+      "id": "e590f780-e3ac-4010-8efd-3b738f4b83b6",
+      "agent_id": "user-agent",
+      "memory_type": "context",
+      "priority": "high",
+      "user_id": "demo_user_001",
+      "title": "Shared context from user-agent",
+      "content": {
+        "profile_created": true,
+        "profile_summary": {
+          "name": "Demo User",
+          "risk_level": "moderate",
+          "experience_level": "intermediate",
+          "investment_goals": [
+            "retirement",
+            "wealth_building"
+          ],
+          "portfolio_value": 50000.0
+        }
+      },
+      "tags": [
+        "shared_context",
+        "user-agent"
+      ],
+      "created_at": "2025-10-18T18:28:07.062756",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "8a878771-61c2-40f8-aaf9-48295eb8b616": {
+      "id": "8a878771-61c2-40f8-aaf9-48295eb8b616",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "demo_user_001",
+      "title": "Quality Assessment: user_profile",
+      "content": {
+        "agent_id": "user-agent",
+        "output_id": "profile_demo_user_001_2025-10-18T18:28:07.063099",
+        "output_type": "user_profile",
+        "user_id": "demo_user_001",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.8,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:28:07.063134",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "user_profile"
+      ],
+      "created_at": "2025-10-18T18:28:07.063149",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "353d1c96-1fcd-4e61-894d-047ac6cbafd5": {
+      "id": "353d1c96-1fcd-4e61-894d-047ac6cbafd5",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "demo_user_001",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "user_profile",
+        "agent_id": "user-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:28:07.063552",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "2d8afe8c-1395-4e4d-8449-02ad71d438be": {
+      "id": "2d8afe8c-1395-4e4d-8449-02ad71d438be",
+      "agent_id": "sentiment-agent",
+      "memory_type": "sentiment_data",
+      "priority": "medium",
+      "user_id": "demo_user_001",
+      "title": "Sentiment: bullish",
+      "content": {
+        "user_id": "demo_user_001",
+        "timestamp": "2025-10-18 18:28:07.064757",
+        "market_sentiment": "bullish",
+        "confidence_level": 0.8,
+        "concerns": [
+          "market_volatility"
+        ],
+        "goals_priority": {},
+        "risk_tolerance_change": 0.1,
+        "notes": null
+      },
+      "tags": [
+        "sentiment",
+        "bullish",
+        "confidence_80"
+      ],
+      "created_at": "2025-10-18T18:28:07.066302",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "f28b1be9-c02e-4b71-bb57-fc4c3829bbe7": {
+      "id": "f28b1be9-c02e-4b71-bb57-fc4c3829bbe7",
+      "agent_id": "sentiment-agent",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "demo_user_001",
+      "title": "Shared context from sentiment-agent",
+      "content": {
+        "sentiment_updated": true,
+        "market_sentiment": "bullish",
+        "confidence_level": 0.8,
+        "concerns": [
+          "market_volatility"
+        ],
+        "risk_tolerance_change": 0.1
+      },
+      "tags": [
+        "shared_context",
+        "sentiment-agent"
+      ],
+      "created_at": "2025-10-18T18:28:07.066810",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    }
+  },
+  "agent_subscriptions": {
+    "llm-agent": [
+      "sentiment_data",
+      "analysis_result"
+    ],
+    "research-quality-controller": [],
+    "user-agent": [
+      "user_profile",
+      "portfolio_data"
+    ],
+    "sentiment-agent": [
+      "sentiment_data"
+    ],
+    "master-agent": [
+      "analysis_result",
+      "recommendation",
+      "shared_knowledge"
+    ]
+  },
+  "last_updated": "2025-10-18T18:28:07.072422"
+}

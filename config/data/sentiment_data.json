@@ -1,0 +1,16 @@
+{
+  "demo_user_001": [
+    {
+      "user_id": "demo_user_001",
+      "timestamp": "2025-10-18T18:28:07.064757",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.8,
+      "concerns": [
+        "market_volatility"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": 0.1,
+      "notes": null
+    }
+  ]
+}
