@@ -1,0 +1,72 @@
+{
+  "mcpServers": {
+    "user-agent": {
+      "command": "python",
+      "args": ["mcp_servers/user_agent_mcp.py"],
+      "description": "User profile management and portfolio tracking",
+      "capabilities": [
+        "create_user_profile",
+        "get_user_profile", 
+        "update_user_profile",
+        "add_stock_holding",
+        "remove_stock_holding",
+        "get_portfolio_summary",
+        "list_all_users",
+        "delete_user_profile"
+      ]
+    },
+    "sentiment-agent": {
+      "command": "python",
+      "args": ["mcp_servers/sentiment_agent_mcp.py"],
+      "description": "Sentiment analysis and emotional state tracking",
+      "capabilities": [
+        "capture_sentiment",
+        "capture_sentiment_from_text",
+        "get_sentiment_history",
+        "get_latest_sentiment",
+        "get_sentiment_trend",
+        "generate_sentiment_insights",
+        "analyze_sentiment_keywords",
+        "get_sentiment_statistics"
+      ]
+    },
+    "master-agent": {
+      "command": "python",
+      "args": ["mcp_servers/master_agent_mcp.py"],
+      "description": "Central orchestration and comprehensive analysis",
+      "capabilities": [
+        "create_user_profile",
+        "generate_portfolio_analysis",
+        "get_portfolio_summary",
+        "add_stock_holding",
+        "remove_stock_holding",
+        "get_analysis_history",
+        "get_recommendation_history",
+        "get_latest_recommendations",
+        "get_system_status",
+        "list_all_users",
+        "generate_comprehensive_report"
+      ]
+    },
+    "quality-controller": {
+      "command": "python",
+      "args": ["mcp_servers/quality_controller_mcp.py"],
+      "description": "Research quality control and output assessment",
+      "capabilities": [
+        "assess_output_quality",
+        "get_quality_history",
+        "get_agent_performance_report",
+        "optimize_agent_output",
+        "set_quality_thresholds",
+        "get_quality_thresholds",
+        "get_quality_summary",
+        "search_quality_assessments"
+      ]
+    }
+  },
+  "serverSettings": {
+    "timeout": 30,
+    "maxRetries": 3,
+    "logLevel": "INFO"
+  }
+}

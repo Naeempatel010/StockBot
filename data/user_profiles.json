@@ -1,0 +1,84 @@
+{
+  "test_user_001": {
+    "user_id": "test_user_001",
+    "name": "Test User",
+    "age": 30,
+    "income": 75000.0,
+    "risk_level": "moderate",
+    "experience_level": "intermediate",
+    "investment_goals": [
+      "retirement",
+      "wealth_building"
+    ],
+    "time_horizon_years": 20,
+    "portfolio_value": 50000.0,
+    "monthly_investment": 1000.0,
+    "current_holdings": [
+      {
+        "symbol": "AAPL",
+        "shares": 10.0,
+        "purchase_price": 150.0,
+        "current_price": null,
+        "sector": null
+      },
+      {
+        "symbol": "GOOGL",
+        "shares": 5.0,
+        "purchase_price": 2500.0,
+        "current_price": null,
+        "sector": null
+      }
+    ],
+    "constraints": {
+      "max_single_stock_weight": 0.1,
+      "min_diversification_stocks": 5,
+      "max_sector_weight": 0.3,
+      "exclude_sectors": [],
+      "exclude_stocks": [],
+      "max_portfolio_volatility": null
+    },
+    "created_at": "2025-10-18T18:07:06.243778",
+    "updated_at": "2025-10-18T18:07:06.243779"
+  },
+  "quality_test_user": {
+    "user_id": "quality_test_user",
+    "name": "Quality Test User",
+    "age": 35,
+    "income": 80000.0,
+    "risk_level": "moderate",
+    "experience_level": "intermediate",
+    "investment_goals": [
+      "retirement",
+      "wealth_building"
+    ],
+    "time_horizon_years": 25,
+    "portfolio_value": 60000.0,
+    "monthly_investment": 1200.0,
+    "current_holdings": [
+      {
+        "symbol": "AAPL",
+        "shares": 20.0,
+        "purchase_price": 150.0,
+        "current_price": null,
+        "sector": null
+      },
+      {
+        "symbol": "MSFT",
+        "shares": 15.0,
+        "purchase_price": 300.0,
+        "current_price": null,
+        "sector": null
+      }
+    ],
+    "constraints": {
+      "max_single_stock_weight": 0.1,
+      "min_diversification_stocks": 5,
+      "max_sector_weight": 0.3,
+      "exclude_sectors": [],
+      "exclude_stocks": [],
+      "max_portfolio_volatility": null
+    },
+    "created_at": "2025-10-18T18:13:59.932141",
+    "updated_at": "2025-10-18T18:13:59.932142"
+  }
+}

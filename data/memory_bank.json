@@ -1,0 +1,1646 @@
+{
+  "memories": {
+    "4b32c095-a1e6-459b-8aab-e2af588fc856": {
+      "id": "4b32c095-a1e6-459b-8aab-e2af588fc856",
+      "agent_id": "test-agent-1",
+      "memory_type": "user_profile",
+      "priority": "high",
+      "user_id": "user123",
+      "title": "Test User Profile",
+      "content": {
+        "name": "John Doe",
+        "risk_level": "moderate"
+      },
+      "tags": [
+        "test",
+        "user_profile"
+      ],
+      "created_at": "2025-10-18T18:07:06.229619",
+      "expires_at": null,
+      "access_count": 2,
+      "last_accessed": "2025-10-18T18:07:06.230639",
+      "metadata": {}
+    },
+    "92de331b-29ea-46c8-83a1-337624948710": {
+      "id": "92de331b-29ea-46c8-83a1-337624948710",
+      "agent_id": "test-agent-2",
+      "memory_type": "sentiment_data",
+      "priority": "medium",
+      "user_id": "user123",
+      "title": "Test Sentiment",
+      "content": {
+        "sentiment": "positive",
+        "confidence": 0.8
+      },
+      "tags": [
+        "test",
+        "sentiment"
+      ],
+      "created_at": "2025-10-18T18:07:06.230054",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.230641",
+      "metadata": {}
+    },
+    "8bb8c45c-5437-402b-80c7-94d439c66a87": {
+      "id": "8bb8c45c-5437-402b-80c7-94d439c66a87",
+      "agent_id": "test-agent-1",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "user123",
+      "title": "Coordination Request: Test Sentiment Request",
+      "content": {
+        "id": "925f04c7-27ab-464e-934b-80551903fbb1",
+        "requester_agent": "test-agent-1",
+        "target_agent": "test-agent-2",
+        "request_type": "sentiment_request",
+        "user_id": "user123",
+        "title": "Test Sentiment Request",
+        "description": "Request sentiment analysis for user123",
+        "required_data": [
+          "sentiment_analysis"
+        ],
+        "priority": "high",
+        "created_at": "2025-10-18T18:07:06.236373",
+        "expires_at": "2025-10-19T18:07:06.236365",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "sentiment_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.236397",
+      "expires_at": "2025-10-19T18:07:06.236396",
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "d41c541f-5523-4ab6-bc1a-ea7a00ee73e8": {
+      "id": "d41c541f-5523-4ab6-bc1a-ea7a00ee73e8",
+      "agent_id": "test-agent-2",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "user123",
+      "title": "Response to: Test Sentiment Request",
+      "content": {
+        "request_id": "925f04c7-27ab-464e-934b-80551903fbb1",
+        "response_data": {
+          "sentiment": "positive",
+          "confidence": 0.9
+        },
+        "error_message": null,
+        "original_request": {
+          "id": "925f04c7-27ab-464e-934b-80551903fbb1",
+          "requester_agent": "test-agent-1",
+          "target_agent": "test-agent-2",
+          "request_type": "sentiment_request",
+          "user_id": "user123",
+          "title": "Test Sentiment Request",
+          "description": "Request sentiment analysis for user123",
+          "required_data": [
+            "sentiment_analysis"
+          ],
+          "priority": "high",
+          "created_at": "2025-10-18T18:07:06.236373",
+          "expires_at": "2025-10-19T18:07:06.236365",
+          "status": "completed",
+          "response_data": {
+            "sentiment": "positive",
+            "confidence": 0.9
+          },
+          "error_message": null,
+          "metadata": {}
+        }
+      },
+      "tags": [
+        "coordination_response",
+        "sentiment_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.236849",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "e1efb09a-b1c3-49bd-8ea1-331e72347873": {
+      "id": "e1efb09a-b1c3-49bd-8ea1-331e72347873",
+      "agent_id": "user-agent",
+      "memory_type": "user_profile",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "User Profile: Test User",
+      "content": {
+        "user_id": "test_user_001",
+        "name": "Test User",
+        "age": 30,
+        "income": 75000.0,
+        "risk_level": "moderate",
+        "experience_level": "intermediate",
+        "investment_goals": [
+          "retirement",
+          "wealth_building"
+        ],
+        "time_horizon_years": 20,
+        "portfolio_value": 50000.0,
+        "monthly_investment": 1000.0,
+        "current_holdings": [
+          {
+            "symbol": "AAPL",
+            "shares": 10.0,
+            "purchase_price": 150.0,
+            "current_price": null,
+            "sector": null
+          },
+          {
+            "symbol": "GOOGL",
+            "shares": 5.0,
+            "purchase_price": 2500.0,
+            "current_price": null,
+            "sector": null
+          }
+        ],
+        "constraints": {
+          "max_single_stock_weight": 0.1,
+          "min_diversification_stocks": 5,
+          "max_sector_weight": 0.3,
+          "exclude_sectors": [],
+          "exclude_stocks": [],
+          "max_portfolio_volatility": null
+        },
+        "created_at": "2025-10-18 18:07:06.243778",
+        "updated_at": "2025-10-18 18:07:06.243779"
+      },
+      "tags": [
+        "user_profile",
+        "moderate",
+        "intermediate"
+      ],
+      "created_at": "2025-10-18T18:07:06.244187",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254438",
+      "metadata": {}
+    },
+    "043f5e80-f0e9-421f-afce-0dca4c61a874": {
+      "id": "043f5e80-f0e9-421f-afce-0dca4c61a874",
+      "agent_id": "user-agent",
+      "memory_type": "context",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Shared context from user-agent",
+      "content": {
+        "profile_created": true,
+        "profile_summary": {
+          "name": "Test User",
+          "risk_level": "moderate",
+          "experience_level": "intermediate",
+          "investment_goals": [
+            "retirement",
+            "wealth_building"
+          ],
+          "portfolio_value": 50000.0
+        }
+      },
+      "tags": [
+        "shared_context",
+        "user-agent"
+      ],
+      "created_at": "2025-10-18T18:07:06.244735",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254440",
+      "metadata": {}
+    },
+    "d21507ad-a7b1-4b11-9281-07febe97e430": {
+      "id": "d21507ad-a7b1-4b11-9281-07febe97e430",
+      "agent_id": "sentiment-agent",
+      "memory_type": "sentiment_data",
+      "priority": "medium",
+      "user_id": "test_user_001",
+      "title": "Sentiment: bullish",
+      "content": {
+        "user_id": "test_user_001",
+        "timestamp": "2025-10-18 18:07:06.245238",
+        "market_sentiment": "bullish",
+        "confidence_level": 0.8,
+        "concerns": [
+          "market_volatility"
+        ],
+        "goals_priority": {},
+        "risk_tolerance_change": 0.1,
+        "notes": null
+      },
+      "tags": [
+        "sentiment",
+        "bullish",
+        "confidence_80"
+      ],
+      "created_at": "2025-10-18T18:07:06.245590",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254441",
+      "metadata": {}
+    },
+    "58fa55ba-9ca6-49b9-829d-b19b1739333c": {
+      "id": "58fa55ba-9ca6-49b9-829d-b19b1739333c",
+      "agent_id": "sentiment-agent",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user_001",
+      "title": "Shared context from sentiment-agent",
+      "content": {
+        "sentiment_updated": true,
+        "market_sentiment": "bullish",
+        "confidence_level": 0.8,
+        "concerns": [
+          "market_volatility"
+        ],
+        "risk_tolerance_change": 0.1
+      },
+      "tags": [
+        "shared_context",
+        "sentiment-agent"
+      ],
+      "created_at": "2025-10-18T18:07:06.246120",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254441",
+      "metadata": {}
+    },
+    "475e7c87-b096-4ebf-bf8c-ad3c180bb3dc": {
+      "id": "475e7c87-b096-4ebf-bf8c-ad3c180bb3dc",
+      "agent_id": "master-agent",
+      "memory_type": "analysis_result",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Analysis: basic_portfolio",
+      "content": {
+        "user_id": "test_user_001",
+        "analysis_type": "basic_portfolio",
+        "timestamp": "2025-10-18T18:07:06.246674",
+        "portfolio_metrics": {
+          "total_value": 14000.0,
+          "num_holdings": 2,
+          "sector_diversification": {},
+          "largest_holding_weight": 0.8928571428571429
+        },
+        "risk_assessment": {
+          "level": "medium",
+          "factors": [
+            "Low diversification - too few holdings",
+            "High concentration in single stock (89.3%)"
+          ],
+          "user_risk_tolerance": "moderate"
+        },
+        "diversification_score": 0.05,
+        "recommendations": [
+          "Consider adding more stocks to reach minimum of 5 holdings",
+          "Consider diversifying across more sectors"
+        ]
+      },
+      "tags": [
+        "analysis",
+        "basic_portfolio"
+      ],
+      "created_at": "2025-10-18T18:07:06.247081",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254441",
+      "metadata": {}
+    },
+    "a51b1d9f-c3f7-4a5f-b5ec-620e2283215a": {
+      "id": "a51b1d9f-c3f7-4a5f-b5ec-620e2283215a",
+      "agent_id": "master-agent",
+      "memory_type": "context",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Shared context from master-agent",
+      "content": {
+        "analysis_completed": true,
+        "analysis_type": "basic_portfolio",
+        "timestamp": "2025-10-18T18:07:06.246674",
+        "risk_assessment": {
+          "level": "medium",
+          "factors": [
+            "Low diversification - too few holdings",
+            "High concentration in single stock (89.3%)"
+          ],
+          "user_risk_tolerance": "moderate"
+        },
+        "diversification_score": 0.05
+      },
+      "tags": [
+        "shared_context",
+        "master-agent"
+      ],
+      "created_at": "2025-10-18T18:07:06.247679",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254441",
+      "metadata": {}
+    },
+    "a4c13c2d-85f6-4e06-b696-1a1cfd52dbb8": {
+      "id": "a4c13c2d-85f6-4e06-b696-1a1cfd52dbb8",
+      "agent_id": "user-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user_001",
+      "title": "Coordination Request: Sentiment analysis for user test_user_001",
+      "content": {
+        "id": "8edc2101-e25c-4fcb-b244-086af6b56db0",
+        "requester_agent": "user-agent",
+        "target_agent": "sentiment-agent",
+        "request_type": "sentiment_request",
+        "user_id": "test_user_001",
+        "title": "Sentiment analysis for user test_user_001",
+        "description": "Request sentiment analysis and insights for user test_user_001",
+        "required_data": [
+          "sentiment_analysis",
+          "user_concerns"
+        ],
+        "priority": "medium",
+        "created_at": "2025-10-18T18:07:06.248318",
+        "expires_at": "2025-10-19T18:07:06.248313",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "sentiment_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.248330",
+      "expires_at": "2025-10-19T18:07:06.248328",
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254443",
+      "metadata": {}
+    },
+    "3ce0741f-0b1b-49cc-9c18-21985256933e": {
+      "id": "3ce0741f-0b1b-49cc-9c18-21985256933e",
+      "agent_id": "sentiment-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user_001",
+      "title": "Response to: Sentiment analysis for user test_user_001",
+      "content": {
+        "request_id": "8edc2101-e25c-4fcb-b244-086af6b56db0",
+        "response_data": {
+          "latest_sentiment": {
+            "user_id": "test_user_001",
+            "timestamp": "2025-10-18 18:07:06.245238",
+            "market_sentiment": "bullish",
+            "confidence_level": 0.8,
+            "concerns": [
+              "market_volatility"
+            ],
+            "goals_priority": {},
+            "risk_tolerance_change": 0.1,
+            "notes": null
+          },
+          "sentiment_insights": {
+            "current_sentiment": {
+              "market_outlook": "bullish",
+              "confidence": 0.8,
+              "main_concerns": [
+                "market_volatility"
+              ],
+              "risk_tolerance_change": 0.1
+            },
+            "trend_analysis": {
+              "period_days": 30,
+              "total_entries": 4,
+              "sentiment_distribution": {
+                "bullish": 4,
+                "bearish": 0,
+                "neutral": 0
+              },
+              "dominant_sentiment": "bullish",
+              "average_confidence": 0.725,
+              "average_risk_change": 0.1,
+              "top_concerns": [
+                "inflation",
+                "technology",
+                "market_volatility"
+              ],
+              "trend_analysis": {
+                "confidence_trend": "improving",
+                "sentiment_shift": "stable",
+                "trend_strength": 0.050000000000000044
+              }
+            },
+            "recommendations": [
+              "Bullish sentiment with high confidence - ensure portfolio is not over-leveraged"
+            ]
+          },
+          "sentiment_history_count": 4
+        },
+        "error_message": null,
+        "original_request": {
+          "id": "8edc2101-e25c-4fcb-b244-086af6b56db0",
+          "requester_agent": "user-agent",
+          "target_agent": "sentiment-agent",
+          "request_type": "sentiment_request",
+          "user_id": "test_user_001",
+          "title": "Sentiment analysis for user test_user_001",
+          "description": "Request sentiment analysis and insights for user test_user_001",
+          "required_data": [
+            "sentiment_analysis",
+            "user_concerns"
+          ],
+          "priority": "medium",
+          "created_at": "2025-10-18T18:07:06.248318",
+          "expires_at": "2025-10-19T18:07:06.248313",
+          "status": "completed",
+          "response_data": {
+            "latest_sentiment": {
+              "user_id": "test_user_001",
+              "timestamp": "2025-10-18 18:07:06.245238",
+              "market_sentiment": "bullish",
+              "confidence_level": 0.8,
+              "concerns": [
+                "market_volatility"
+              ],
+              "goals_priority": {},
+              "risk_tolerance_change": 0.1,
+              "notes": null
+            },
+            "sentiment_insights": {
+              "current_sentiment": {
+                "market_outlook": "bullish",
+                "confidence": 0.8,
+                "main_concerns": [
+                  "market_volatility"
+                ],
+                "risk_tolerance_change": 0.1
+              },
+              "trend_analysis": {
+                "period_days": 30,
+                "total_entries": 4,
+                "sentiment_distribution": {
+                  "bullish": 4,
+                  "bearish": 0,
+                  "neutral": 0
+                },
+                "dominant_sentiment": "bullish",
+                "average_confidence": 0.725,
+                "average_risk_change": 0.1,
+                "top_concerns": [
+                  "inflation",
+                  "technology",
+                  "market_volatility"
+                ],
+                "trend_analysis": {
+                  "confidence_trend": "improving",
+                  "sentiment_shift": "stable",
+                  "trend_strength": 0.050000000000000044
+                }
+              },
+              "recommendations": [
+                "Bullish sentiment with high confidence - ensure portfolio is not over-leveraged"
+              ]
+            },
+            "sentiment_history_count": 4
+          },
+          "error_message": null,
+          "metadata": {}
+        }
+      },
+      "tags": [
+        "coordination_response",
+        "sentiment_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.249085",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254443",
+      "metadata": {}
+    },
+    "9b96f9ac-c7ba-4c03-b04d-cbce9b8f3f66": {
+      "id": "9b96f9ac-c7ba-4c03-b04d-cbce9b8f3f66",
+      "agent_id": "user-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Coordination Request: Portfolio analysis for user test_user_001",
+      "content": {
+        "id": "18ad1ba6-3693-42b2-accf-c5372e3a6e2d",
+        "requester_agent": "user-agent",
+        "target_agent": "master-agent",
+        "request_type": "analysis_request",
+        "user_id": "test_user_001",
+        "title": "Portfolio analysis for user test_user_001",
+        "description": "Request comprehensive portfolio analysis for user test_user_001",
+        "required_data": [
+          "portfolio_analysis",
+          "risk_assessment"
+        ],
+        "priority": "high",
+        "created_at": "2025-10-18T18:07:06.249957",
+        "expires_at": "2025-10-19T18:07:06.249954",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "analysis_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.249971",
+      "expires_at": "2025-10-19T18:07:06.249970",
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254444",
+      "metadata": {}
+    },
+    "b4ed8fe7-9fc0-419e-b2bf-92e04d6f0096": {
+      "id": "b4ed8fe7-9fc0-419e-b2bf-92e04d6f0096",
+      "agent_id": "master-agent",
+      "memory_type": "analysis_result",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Analysis: basic_portfolio",
+      "content": {
+        "user_id": "test_user_001",
+        "analysis_type": "basic_portfolio",
+        "timestamp": "2025-10-18T18:07:06.250854",
+        "portfolio_metrics": {
+          "total_value": 14000.0,
+          "num_holdings": 2,
+          "sector_diversification": {},
+          "largest_holding_weight": 0.8928571428571429
+        },
+        "risk_assessment": {
+          "level": "medium",
+          "factors": [
+            "Low diversification - too few holdings",
+            "High concentration in single stock (89.3%)"
+          ],
+          "user_risk_tolerance": "moderate"
+        },
+        "diversification_score": 0.05,
+        "recommendations": [
+          "Consider adding more stocks to reach minimum of 5 holdings",
+          "Consider diversifying across more sectors"
+        ]
+      },
+      "tags": [
+        "analysis",
+        "basic_portfolio"
+      ],
+      "created_at": "2025-10-18T18:07:06.251268",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254444",
+      "metadata": {}
+    },
+    "8cf08388-ec0d-47ea-8043-7d53766f79c9": {
+      "id": "8cf08388-ec0d-47ea-8043-7d53766f79c9",
+      "agent_id": "master-agent",
+      "memory_type": "context",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Shared context from master-agent",
+      "content": {
+        "analysis_completed": true,
+        "analysis_type": "basic_portfolio",
+        "timestamp": "2025-10-18T18:07:06.250854",
+        "risk_assessment": {
+          "level": "medium",
+          "factors": [
+            "Low diversification - too few holdings",
+            "High concentration in single stock (89.3%)"
+          ],
+          "user_risk_tolerance": "moderate"
+        },
+        "diversification_score": 0.05
+      },
+      "tags": [
+        "shared_context",
+        "master-agent"
+      ],
+      "created_at": "2025-10-18T18:07:06.252205",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254444",
+      "metadata": {}
+    },
+    "98d12256-09a2-4de5-ab6b-b360a0586fc4": {
+      "id": "98d12256-09a2-4de5-ab6b-b360a0586fc4",
+      "agent_id": "master-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Response to: Portfolio analysis for user test_user_001",
+      "content": {
+        "request_id": "18ad1ba6-3693-42b2-accf-c5372e3a6e2d",
+        "response_data": {
+          "portfolio_analysis": {
+            "user_id": "test_user_001",
+            "analysis_type": "basic_portfolio",
+            "timestamp": "2025-10-18T18:07:06.250854",
+            "portfolio_metrics": {
+              "total_value": 14000.0,
+              "num_holdings": 2,
+              "sector_diversification": {},
+              "largest_holding_weight": 0.8928571428571429
+            },
+            "risk_assessment": {
+              "level": "medium",
+              "factors": [
+                "Low diversification - too few holdings",
+                "High concentration in single stock (89.3%)"
+              ],
+              "user_risk_tolerance": "moderate"
+            },
+            "diversification_score": 0.05,
+            "recommendations": [
+              "Consider adding more stocks to reach minimum of 5 holdings",
+              "Consider diversifying across more sectors"
+            ]
+          },
+          "portfolio_summary": {
+            "user_id": "test_user_001",
+            "name": "Test User",
+            "portfolio_value": 50000.0,
+            "risk_level": "moderate",
+            "experience_level": "intermediate",
+            "investment_goals": [
+              "retirement",
+              "wealth_building"
+            ],
+            "time_horizon_years": 20,
+            "monthly_investment": 1000.0,
+            "metrics": {
+              "total_value": 14000.0,
+              "num_holdings": 2,
+              "sector_diversification": {},
+              "largest_holding_weight": 0.8928571428571429
+            },
+            "constraints": {
+              "max_single_stock_weight": 0.1,
+              "min_diversification_stocks": 5,
+              "max_sector_weight": 0.3,
+              "exclude_sectors": [],
+              "exclude_stocks": [],
+              "max_portfolio_volatility": null
+            },
+            "last_updated": "2025-10-18T18:06:57.236441"
+          },
+          "analysis_timestamp": "2025-10-18T18:07:06.250854"
+        },
+        "error_message": null,
+        "original_request": {
+          "id": "18ad1ba6-3693-42b2-accf-c5372e3a6e2d",
+          "requester_agent": "user-agent",
+          "target_agent": "master-agent",
+          "request_type": "analysis_request",
+          "user_id": "test_user_001",
+          "title": "Portfolio analysis for user test_user_001",
+          "description": "Request comprehensive portfolio analysis for user test_user_001",
+          "required_data": [
+            "portfolio_analysis",
+            "risk_assessment"
+          ],
+          "priority": "high",
+          "created_at": "2025-10-18T18:07:06.249957",
+          "expires_at": "2025-10-19T18:07:06.249954",
+          "status": "completed",
+          "response_data": {
+            "portfolio_analysis": {
+              "user_id": "test_user_001",
+              "analysis_type": "basic_portfolio",
+              "timestamp": "2025-10-18T18:07:06.250854",
+              "portfolio_metrics": {
+                "total_value": 14000.0,
+                "num_holdings": 2,
+                "sector_diversification": {},
+                "largest_holding_weight": 0.8928571428571429
+              },
+              "risk_assessment": {
+                "level": "medium",
+                "factors": [
+                  "Low diversification - too few holdings",
+                  "High concentration in single stock (89.3%)"
+                ],
+                "user_risk_tolerance": "moderate"
+              },
+              "diversification_score": 0.05,
+              "recommendations": [
+                "Consider adding more stocks to reach minimum of 5 holdings",
+                "Consider diversifying across more sectors"
+              ]
+            },
+            "portfolio_summary": {
+              "user_id": "test_user_001",
+              "name": "Test User",
+              "portfolio_value": 50000.0,
+              "risk_level": "moderate",
+              "experience_level": "intermediate",
+              "investment_goals": [
+                "retirement",
+                "wealth_building"
+              ],
+              "time_horizon_years": 20,
+              "monthly_investment": 1000.0,
+              "metrics": {
+                "total_value": 14000.0,
+                "num_holdings": 2,
+                "sector_diversification": {},
+                "largest_holding_weight": 0.8928571428571429
+              },
+              "constraints": {
+                "max_single_stock_weight": 0.1,
+                "min_diversification_stocks": 5,
+                "max_sector_weight": 0.3,
+                "exclude_sectors": [],
+                "exclude_stocks": [],
+                "max_portfolio_volatility": null
+              },
+              "last_updated": "2025-10-18T18:06:57.236441"
+            },
+            "analysis_timestamp": "2025-10-18T18:07:06.250854"
+          },
+          "error_message": null,
+          "metadata": {}
+        }
+      },
+      "tags": [
+        "coordination_response",
+        "analysis_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.253183",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.254445",
+      "metadata": {}
+    },
+    "f030698d-5394-4ce4-a525-b3cfbd5b40e1": {
+      "id": "f030698d-5394-4ce4-a525-b3cfbd5b40e1",
+      "agent_id": "user-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Coordination Request: Request sentiment_analysis for user test_user_001",
+      "content": {
+        "id": "70e2dae3-3b2d-49b1-90a9-1b0c971966f0",
+        "requester_agent": "user-agent",
+        "target_agent": "sentiment-agent",
+        "request_type": "data_request",
+        "user_id": "test_user_001",
+        "title": "Request sentiment_analysis for user test_user_001",
+        "description": "Requesting sentiment_analysis data for user test_user_001",
+        "required_data": [
+          "sentiment_analysis"
+        ],
+        "priority": "high",
+        "created_at": "2025-10-18T18:07:06.255691",
+        "expires_at": "2025-10-18T19:07:06.255688",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "data_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.255701",
+      "expires_at": "2025-10-18T19:07:06.255700",
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "27398657-17fc-4e47-84d5-0fac0ea11f3d": {
+      "id": "27398657-17fc-4e47-84d5-0fac0ea11f3d",
+      "agent_id": "user-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Coordination Request: Request portfolio_analysis for user test_user_001",
+      "content": {
+        "id": "555d537f-309f-466a-9953-1bcdca8fb5ce",
+        "requester_agent": "user-agent",
+        "target_agent": "master-agent",
+        "request_type": "data_request",
+        "user_id": "test_user_001",
+        "title": "Request portfolio_analysis for user test_user_001",
+        "description": "Requesting portfolio_analysis data for user test_user_001",
+        "required_data": [
+          "portfolio_analysis"
+        ],
+        "priority": "high",
+        "created_at": "2025-10-18T18:07:06.257059",
+        "expires_at": "2025-10-18T19:07:06.257056",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "data_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.257068",
+      "expires_at": "2025-10-18T19:07:06.257067",
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "75539593-6b68-420b-a555-e0688626c364": {
+      "id": "75539593-6b68-420b-a555-e0688626c364",
+      "agent_id": "user-agent",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "test_user_001",
+      "title": "Coordination Request: Request recommendations for user test_user_001",
+      "content": {
+        "id": "613d9ac9-3e94-41b3-94e5-db04e6fb0881",
+        "requester_agent": "user-agent",
+        "target_agent": "master-agent",
+        "request_type": "data_request",
+        "user_id": "test_user_001",
+        "title": "Request recommendations for user test_user_001",
+        "description": "Requesting recommendations data for user test_user_001",
+        "required_data": [
+          "recommendations"
+        ],
+        "priority": "high",
+        "created_at": "2025-10-18T18:07:06.258471",
+        "expires_at": "2025-10-18T19:07:06.258468",
+        "status": "pending",
+        "response_data": null,
+        "error_message": null,
+        "metadata": {}
+      },
+      "tags": [
+        "coordination_request",
+        "data_request"
+      ],
+      "created_at": "2025-10-18T18:07:06.258480",
+      "expires_at": "2025-10-18T19:07:06.258478",
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "02f8b04d-65c4-4ec1-b1d4-448609f1992d": {
+      "id": "02f8b04d-65c4-4ec1-b1d4-448609f1992d",
+      "agent_id": "persistence-test",
+      "memory_type": "shared_knowledge",
+      "priority": "high",
+      "user_id": "user456",
+      "title": "Persistence Test Memory",
+      "content": {
+        "test": "data",
+        "timestamp": "2025-10-18T18:07:06.264967"
+      },
+      "tags": [
+        "persistence",
+        "test"
+      ],
+      "created_at": "2025-10-18T18:07:06.264992",
+      "expires_at": null,
+      "access_count": 1,
+      "last_accessed": "2025-10-18T18:07:06.270731",
+      "metadata": {}
+    },
+    "17067116-d5d4-4bba-94d2-c5b8772641d3": {
+      "id": "17067116-d5d4-4bba-94d2-c5b8772641d3",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "test-agent",
+        "output_id": "test_output_001",
+        "output_type": "portfolio_analysis",
+        "user_id": "test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 1.0,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.915260",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.915291",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "e3a8bd7b-b175-402d-9c1b-47b9d2e869ca": {
+      "id": "e3a8bd7b-b175-402d-9c1b-47b9d2e869ca",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "portfolio_analysis",
+        "agent_id": "test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.916703",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "3015254f-3bba-41da-aeb7-49e50bbc6a81": {
+      "id": "3015254f-3bba-41da-aeb7-49e50bbc6a81",
+      "agent_id": "user-agent",
+      "memory_type": "user_profile",
+      "priority": "high",
+      "user_id": "quality_test_user",
+      "title": "User Profile: Quality Test User",
+      "content": {
+        "user_id": "quality_test_user",
+        "name": "Quality Test User",
+        "age": 35,
+        "income": 80000.0,
+        "risk_level": "moderate",
+        "experience_level": "intermediate",
+        "investment_goals": [
+          "retirement",
+          "wealth_building"
+        ],
+        "time_horizon_years": 25,
+        "portfolio_value": 60000.0,
+        "monthly_investment": 1200.0,
+        "current_holdings": [
+          {
+            "symbol": "AAPL",
+            "shares": 20.0,
+            "purchase_price": 150.0,
+            "current_price": null,
+            "sector": null
+          },
+          {
+            "symbol": "MSFT",
+            "shares": 15.0,
+            "purchase_price": 300.0,
+            "current_price": null,
+            "sector": null
+          }
+        ],
+        "constraints": {
+          "max_single_stock_weight": 0.1,
+          "min_diversification_stocks": 5,
+          "max_sector_weight": 0.3,
+          "exclude_sectors": [],
+          "exclude_stocks": [],
+          "max_portfolio_volatility": null
+        },
+        "created_at": "2025-10-18 18:13:59.932141",
+        "updated_at": "2025-10-18 18:13:59.932142"
+      },
+      "tags": [
+        "user_profile",
+        "moderate",
+        "intermediate"
+      ],
+      "created_at": "2025-10-18T18:13:59.932565",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "9cd8d023-30cc-4c05-94b8-f27fc28fc119": {
+      "id": "9cd8d023-30cc-4c05-94b8-f27fc28fc119",
+      "agent_id": "user-agent",
+      "memory_type": "context",
+      "priority": "high",
+      "user_id": "quality_test_user",
+      "title": "Shared context from user-agent",
+      "content": {
+        "profile_created": true,
+        "profile_summary": {
+          "name": "Quality Test User",
+          "risk_level": "moderate",
+          "experience_level": "intermediate",
+          "investment_goals": [
+            "retirement",
+            "wealth_building"
+          ],
+          "portfolio_value": 60000.0
+        }
+      },
+      "tags": [
+        "shared_context",
+        "user-agent"
+      ],
+      "created_at": "2025-10-18T18:13:59.934151",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "c9adc9ba-2edf-48a7-9e91-3b572921aa41": {
+      "id": "c9adc9ba-2edf-48a7-9e91-3b572921aa41",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "quality_test_user",
+      "title": "Quality Assessment: user_profile",
+      "content": {
+        "agent_id": "user-agent",
+        "output_id": "profile_quality_test_user_2025-10-18T18:13:59.935628",
+        "output_type": "user_profile",
+        "user_id": "quality_test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.8,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.935667",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "user_profile"
+      ],
+      "created_at": "2025-10-18T18:13:59.935685",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "2b0cae33-8153-4765-be44-2eebe66b6fec": {
+      "id": "2b0cae33-8153-4765-be44-2eebe66b6fec",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "quality_test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "user_profile",
+        "agent_id": "user-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.937215",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "12d417f2-f4b7-4880-8f63-9a31379a3bc1": {
+      "id": "12d417f2-f4b7-4880-8f63-9a31379a3bc1",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "test-agent",
+        "output_id": "poor_output_001",
+        "output_type": "portfolio_analysis",
+        "user_id": "test_user",
+        "overall_quality": "acceptable",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 0.6666666666666666,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output incomplete - missing key information",
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Include all required sections and data points",
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.946359",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "acceptable",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.946381",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "dbed53b1-4f02-4974-9e6f-455c91511693": {
+      "id": "dbed53b1-4f02-4974-9e6f-455c91511693",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "acceptable",
+        "critical_issues": 0,
+        "recommendations_count": 3,
+        "output_type": "portfolio_analysis",
+        "agent_id": "test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.947989",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "42c7b5ae-5100-4f2b-97e8-04665723fdad": {
+      "id": "42c7b5ae-5100-4f2b-97e8-04665723fdad",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "test-agent",
+        "output_id": "test_case_0",
+        "output_type": "portfolio_analysis",
+        "user_id": "test_user",
+        "overall_quality": "excellent",
+        "metrics": {
+          "accuracy": 1.0,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 1.0,
+          "clarity": 0.9999999999999999,
+          "source_credibility": 0.9999999999999999
+        },
+        "issues": [
+          "Output not relevant to user context"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.962806",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "excellent",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.962828",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "d71cd564-c37e-47f7-80cd-d35147f8aeeb": {
+      "id": "d71cd564-c37e-47f7-80cd-d35147f8aeeb",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "excellent",
+        "critical_issues": 0,
+        "recommendations_count": 1,
+        "output_type": "portfolio_analysis",
+        "agent_id": "test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.964516",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "7945f2b9-f6d8-487e-9e0a-f40bd441d933": {
+      "id": "7945f2b9-f6d8-487e-9e0a-f40bd441d933",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "test-agent",
+        "output_id": "test_case_1",
+        "output_type": "portfolio_analysis",
+        "user_id": "test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.9,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.966223",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.966237",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "b7b15e01-d38a-4f65-ad44-571e17d977aa": {
+      "id": "b7b15e01-d38a-4f65-ad44-571e17d977aa",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "portfolio_analysis",
+        "agent_id": "test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.968053",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "465641a6-d3da-434d-a7fd-1aa6b795d752": {
+      "id": "465641a6-d3da-434d-a7fd-1aa6b795d752",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "test-agent",
+        "output_id": "test_case_2",
+        "output_type": "portfolio_analysis",
+        "user_id": "test_user",
+        "overall_quality": "acceptable",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 0.6666666666666666,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output incomplete - missing key information",
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Include all required sections and data points",
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.969869",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "acceptable",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.969882",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "692edeb6-0873-4f90-990b-3788ef27d65a": {
+      "id": "692edeb6-0873-4f90-990b-3788ef27d65a",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "acceptable",
+        "critical_issues": 0,
+        "recommendations_count": 3,
+        "output_type": "portfolio_analysis",
+        "agent_id": "test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.971699",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "fbb6f136-77d2-4a56-8816-b9e41d9bf004": {
+      "id": "fbb6f136-77d2-4a56-8816-b9e41d9bf004",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "memory-test-agent",
+        "output_id": "memory_test_0",
+        "output_type": "portfolio_analysis",
+        "user_id": "memory_test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.981852",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.981870",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "e9c13864-bf49-4181-881e-80cb17ae339f": {
+      "id": "e9c13864-bf49-4181-881e-80cb17ae339f",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "portfolio_analysis",
+        "agent_id": "memory-test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.983881",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "fe66e506-127b-4e88-bf3c-1adbee29fdad": {
+      "id": "fe66e506-127b-4e88-bf3c-1adbee29fdad",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "memory-test-agent",
+        "output_id": "memory_test_1",
+        "output_type": "portfolio_analysis",
+        "user_id": "memory_test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.985865",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.985877",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "9fcb417b-70fb-4655-bc71-f458f7839c11": {
+      "id": "9fcb417b-70fb-4655-bc71-f458f7839c11",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "portfolio_analysis",
+        "agent_id": "memory-test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.987855",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "3a29922c-66ae-473c-9ea2-34e3a51cd3fc": {
+      "id": "3a29922c-66ae-473c-9ea2-34e3a51cd3fc",
+      "agent_id": "research-quality-controller",
+      "memory_type": "shared_knowledge",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Quality Assessment: portfolio_analysis",
+      "content": {
+        "agent_id": "memory-test-agent",
+        "output_id": "memory_test_2",
+        "output_type": "portfolio_analysis",
+        "user_id": "memory_test_user",
+        "overall_quality": "good",
+        "metrics": {
+          "accuracy": 0.8,
+          "completeness": 1.0,
+          "relevance": 0.7999999999999999,
+          "consistency": 0.8,
+          "timeliness": 0.9,
+          "clarity": 0.7999999999999999,
+          "source_credibility": 0.7
+        },
+        "issues": [
+          "Output not relevant to user context",
+          "Sources may not be credible"
+        ],
+        "recommendations": [
+          "Tailor content to user's specific needs and goals",
+          "Use verified and authoritative data sources"
+        ],
+        "assessed_at": "2025-10-18T18:13:59.989884",
+        "assessor_id": "research-quality-controller"
+      },
+      "tags": [
+        "quality_assessment",
+        "good",
+        "portfolio_analysis"
+      ],
+      "created_at": "2025-10-18T18:13:59.989895",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    },
+    "eeb1950d-4135-47e6-9498-13c5f5bedb54": {
+      "id": "eeb1950d-4135-47e6-9498-13c5f5bedb54",
+      "agent_id": "research-quality-controller",
+      "memory_type": "context",
+      "priority": "medium",
+      "user_id": "memory_test_user",
+      "title": "Shared context from research-quality-controller",
+      "content": {
+        "quality_assessment_completed": true,
+        "overall_quality": "good",
+        "critical_issues": 0,
+        "recommendations_count": 2,
+        "output_type": "portfolio_analysis",
+        "agent_id": "memory-test-agent"
+      },
+      "tags": [
+        "shared_context",
+        "research-quality-controller"
+      ],
+      "created_at": "2025-10-18T18:13:59.991933",
+      "expires_at": null,
+      "access_count": 0,
+      "last_accessed": null,
+      "metadata": {}
+    }
+  },
+  "agent_subscriptions": {
+    "test-agent-1": [
+      "user_profile",
+      "portfolio_data"
+    ],
+    "test-agent-2": [
+      "sentiment_data"
+    ],
+    "user-agent": [
+      "user_profile",
+      "portfolio_data"
+    ],
+    "sentiment-agent": [
+      "sentiment_data"
+    ],
+    "master-agent": [
+      "analysis_result",
+      "recommendation",
+      "shared_knowledge"
+    ],
+    "research-quality-controller": []
+  },
+  "last_updated": "2025-10-18T18:13:59.992217"
+}

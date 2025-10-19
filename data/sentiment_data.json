@@ -1,0 +1,95 @@
+{
+  "test_user_001": [
+    {
+      "user_id": "test_user_001",
+      "timestamp": "2025-10-18T17:53:52.781125",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.7,
+      "concerns": [
+        "inflation",
+        "technology"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling optimistic about the tech sector. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    },
+    {
+      "user_id": "test_user_001",
+      "timestamp": "2025-10-18T17:54:02.319061",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.7,
+      "concerns": [
+        "inflation",
+        "technology"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling optimistic about the tech sector. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    },
+    {
+      "user_id": "test_user_001",
+      "timestamp": "2025-10-18T17:55:20.097669",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.7,
+      "concerns": [
+        "inflation",
+        "technology"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling optimistic about the tech sector. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    },
+    {
+      "user_id": "test_user_001",
+      "timestamp": "2025-10-18T18:07:06.245238",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.8,
+      "concerns": [
+        "market_volatility"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": 0.1,
+      "notes": null
+    }
+  ],
+  "persistence_test_001": [],
+  "mcp_demo_user_002": [
+    {
+      "user_id": "mcp_demo_user_002",
+      "timestamp": "2025-10-18T18:01:09.138663",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.5,
+      "concerns": [
+        "inflation"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling very optimistic about the market. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    },
+    {
+      "user_id": "mcp_demo_user_002",
+      "timestamp": "2025-10-18T18:01:14.865823",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.5,
+      "concerns": [
+        "inflation"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling very optimistic about the market. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    },
+    {
+      "user_id": "mcp_demo_user_002",
+      "timestamp": "2025-10-18T18:01:27.504509",
+      "market_sentiment": "bullish",
+      "confidence_level": 0.5,
+      "concerns": [
+        "inflation"
+      ],
+      "goals_priority": {},
+      "risk_tolerance_change": null,
+      "notes": "I'm feeling very optimistic about the market. The recent earnings reports look strong and I believe we're in a bull market. However, I'm concerned about inflation and potential interest rate hikes."
+    }
+  ],
+  "mcp_demo_user_003": []
+}

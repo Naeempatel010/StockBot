@@ -1,0 +1,223 @@
+{
+  "test_user_001": [
+    {
+      "user_id": "test_user_001",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T17:54:02.319401",
+      "portfolio_metrics": {
+        "total_value": 44350.0,
+        "num_holdings": 3,
+        "sector_diversification": {
+          "Technology": 1.0
+        },
+        "largest_holding_weight": 0.5862457722660653
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (58.6%)",
+          "High concentration in Technology sector (100.0%)"
+        ],
+        "user_risk_tolerance": "moderate"
+      },
+      "diversification_score": 0.125,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "test_user_001",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T17:55:20.098049",
+      "portfolio_metrics": {
+        "total_value": 44350.0,
+        "num_holdings": 3,
+        "sector_diversification": {
+          "Technology": 1.0
+        },
+        "largest_holding_weight": 0.5862457722660653
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (58.6%)",
+          "High concentration in Technology sector (100.0%)"
+        ],
+        "user_risk_tolerance": "moderate"
+      },
+      "diversification_score": 0.125,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "test_user_001",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T17:55:24.885808",
+      "portfolio_metrics": {
+        "total_value": 44350.0,
+        "num_holdings": 3,
+        "sector_diversification": {
+          "Technology": 1.0
+        },
+        "largest_holding_weight": 0.5862457722660653
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (58.6%)",
+          "High concentration in Technology sector (100.0%)"
+        ],
+        "user_risk_tolerance": "moderate"
+      },
+      "diversification_score": 0.125,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "test_user_001",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T18:07:06.246674",
+      "portfolio_metrics": {
+        "total_value": 14000.0,
+        "num_holdings": 2,
+        "sector_diversification": {},
+        "largest_holding_weight": 0.8928571428571429
+      },
+      "risk_assessment": {
+        "level": "medium",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (89.3%)"
+        ],
+        "user_risk_tolerance": "moderate"
+      },
+      "diversification_score": 0.05,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "test_user_001",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T18:07:06.250854",
+      "portfolio_metrics": {
+        "total_value": 14000.0,
+        "num_holdings": 2,
+        "sector_diversification": {},
+        "largest_holding_weight": 0.8928571428571429
+      },
+      "risk_assessment": {
+        "level": "medium",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (89.3%)"
+        ],
+        "user_risk_tolerance": "moderate"
+      },
+      "diversification_score": 0.05,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    }
+  ],
+  "persistence_test_001": [],
+  "mcp_demo_user_003": [
+    {
+      "user_id": "mcp_demo_user_003",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T18:01:14.878858",
+      "portfolio_metrics": {
+        "total_value": 21500.0,
+        "num_holdings": 2,
+        "sector_diversification": {
+          "Technology": 0.5581395348837209,
+          "Healthcare": 0.4418604651162791
+        },
+        "largest_holding_weight": 0.5581395348837209
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (55.8%)",
+          "High concentration in Technology sector (55.8%)",
+          "High concentration in Healthcare sector (44.2%)"
+        ],
+        "user_risk_tolerance": "aggressive"
+      },
+      "diversification_score": 0.15000000000000002,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "mcp_demo_user_003",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T18:01:27.513816",
+      "portfolio_metrics": {
+        "total_value": 21500.0,
+        "num_holdings": 2,
+        "sector_diversification": {
+          "Technology": 0.5581395348837209,
+          "Healthcare": 0.4418604651162791
+        },
+        "largest_holding_weight": 0.5581395348837209
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (55.8%)",
+          "High concentration in Technology sector (55.8%)",
+          "High concentration in Healthcare sector (44.2%)"
+        ],
+        "user_risk_tolerance": "aggressive"
+      },
+      "diversification_score": 0.15000000000000002,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    },
+    {
+      "user_id": "mcp_demo_user_003",
+      "analysis_type": "basic_portfolio",
+      "timestamp": "2025-10-18T18:01:27.514348",
+      "portfolio_metrics": {
+        "total_value": 21500.0,
+        "num_holdings": 2,
+        "sector_diversification": {
+          "Technology": 0.5581395348837209,
+          "Healthcare": 0.4418604651162791
+        },
+        "largest_holding_weight": 0.5581395348837209
+      },
+      "risk_assessment": {
+        "level": "high",
+        "factors": [
+          "Low diversification - too few holdings",
+          "High concentration in single stock (55.8%)",
+          "High concentration in Technology sector (55.8%)",
+          "High concentration in Healthcare sector (44.2%)"
+        ],
+        "user_risk_tolerance": "aggressive"
+      },
+      "diversification_score": 0.15000000000000002,
+      "recommendations": [
+        "Consider adding more stocks to reach minimum of 5 holdings",
+        "Consider diversifying across more sectors"
+      ]
+    }
+  ]
+}
