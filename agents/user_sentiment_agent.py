@@ -9,7 +9,7 @@ from typing import Dict, List, Optional, Any
 from pathlib import Path
 
 from models import UserSentiment, UserProfile
-from config import SENTIMENT_DATA_FILE
+from config.config import SENTIMENT_DATA_FILE
 from memory_bank import MemoryBank, MemoryType, MemoryPriority
 from agent_coordinator import AgentCoordinator, CoordinationRequestType
 

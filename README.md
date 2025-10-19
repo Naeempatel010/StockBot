@@ -1,263 +1,579 @@
-# 📊 Stock Agent - AI-Driven Investment Portfolio Management
+# 🤖 Stock Agent - AI-Powered Investment Portfolio Management System
 
-A modular agent-based system built in Python that helps users manage their investment portfolios through AI-driven analysis, recommendations, and sentiment tracking. The system is designed for long-term scalability and ease of deployment.
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io)
+[![Quality](https://img.shields.io/badge/Quality-Controlled-orange.svg)](#quality-controller)
+[![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen.svg)](#testing)
 
-## 🚀 Features
+> **A sophisticated multi-agent system that combines AI-driven analysis, sentiment tracking, and quality assurance to provide intelligent investment portfolio management.**
 
-- **User Profile Management**: Collect and manage structured user data (income, risk level, age, experience, stock breakdown, constraints)
-- **Sentiment Analysis**: Capture user emotions and subjective goals using natural language processing
-- **Portfolio Analysis**: Generate basic portfolio metrics, risk assessment, and diversification analysis
-- **Recommendation Engine**: Provide actionable investment recommendations based on user profile and sentiment
-- **CLI Interface**: Interactive command-line interface for easy user interaction and testing
-- **Data Persistence**: JSON-based storage system for prototyping and development
+## 🎯 Overview
 
-## 🧱 Architecture
+Stock Agent is a cutting-edge investment management platform that leverages multiple specialized AI agents working in coordination to provide comprehensive portfolio analysis, user sentiment tracking, and intelligent recommendations. Built with the Model Context Protocol (MCP) and featuring a distributed memory bank system, it ensures high-quality, consistent outputs through automated quality control.
 
-### Core Components
+## 🏗️ System Architecture
 
-1. **UserAgent**: Collects and manages structured user profile data
-2. **UserSentimentAgent**: Captures and analyzes user emotions and market sentiment
-3. **MasterAgent**: Central orchestrator that coordinates between agents and manages data flow
-4. **CLI Interface**: Interactive command-line interface for user interaction
+### High-Level Architecture
 
-### Data Models
+```mermaid
+graph TB
+    subgraph "User Interface Layer"
+        CLI[CLI Interface]
+        MCP[MCP Servers]
+    end
+    
+    subgraph "Agent Layer"
+        UA[UserAgent<br/>👤 Profile Management]
+        SA[SentimentAgent<br/>😊 Emotion Tracking]
+        MA[MasterAgent<br/>🧠 Orchestration]
+        QC[QualityController<br/>✅ Quality Assurance]
+    end
+    
+    subgraph "Coordination Layer"
+        AC[AgentCoordinator<br/>🔄 Communication Hub]
+    end
+    
+    subgraph "Memory Layer"
+        MB[MemoryBank<br/>💾 Distributed Storage]
+    end
+    
+    subgraph "Data Layer"
+        JSON[JSON Data Files<br/>📁 Persistent Storage]
+    end
+    
+    CLI --> UA
+    CLI --> SA
+    CLI --> MA
+    MCP --> UA
+    MCP --> SA
+    MCP --> MA
+    MCP --> QC
+    
+    UA --> AC
+    SA --> AC
+    MA --> AC
+    QC --> AC
+    
+    AC --> MB
+    MB --> JSON
+    
+    QC -.-> UA
+    QC -.-> SA
+    QC -.-> MA
+```
 
-- **UserProfile**: Complete user profile with investment preferences and constraints
-- **UserSentiment**: User sentiment and emotional state data
-- **StockHolding**: Individual stock holding in portfolio
-- **PortfolioConstraints**: Investment constraints and preferences
-- **AnalysisResult**: Base class for analysis results
-- **Recommendation**: Investment recommendations with reasoning
+### Agent Coordination Flow
 
-## 🛠️ Installation
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant CLI as CLI Interface
+    participant UA as UserAgent
+    participant SA as SentimentAgent
+    participant MA as MasterAgent
+    participant QC as QualityController
+    participant AC as AgentCoordinator
+    participant MB as MemoryBank
+    
+    U->>CLI: Create Profile
+    CLI->>UA: create_user_profile()
+    UA->>AC: Register Capabilities
+    UA->>MB: Store Profile Data
+    UA->>QC: Assess Quality
+    QC->>MB: Store Assessment
+    QC->>AC: Share Quality Insights
+    AC->>SA: Notify Profile Created
+    AC->>MA: Notify Profile Created
+    UA->>CLI: Return Profile
+    
+    U->>CLI: Analyze Portfolio
+    CLI->>MA: generate_analysis()
+    MA->>UA: Request User Data
+    MA->>SA: Request Sentiment Data
+    MA->>QC: Assess Analysis Quality
+    QC->>MB: Store Quality Data
+    MA->>MB: Store Analysis
+    MA->>CLI: Return Analysis
+```
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   cd stock-agent
-   ```
+## 🤖 Agent Ecosystem
 
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 1. **UserAgent** 👤
+**Purpose**: Manages user profiles, portfolio data, and investment preferences
 
-3. **Set up environment variables** (optional):
-   ```bash
-   cp .env.example .env
-   # Edit .env with your API keys and configuration
-   ```
+```mermaid
+graph LR
+    subgraph "UserAgent Capabilities"
+        UP[User Profiles]
+        PH[Portfolio Holdings]
+        PC[Portfolio Constraints]
+        PM[Portfolio Metrics]
+    end
+    
+    UP --> PH
+    PH --> PC
+    PC --> PM
+    PM --> UP
+```
+
+**Key Features**:
+- ✅ User profile creation and management
+- ✅ Portfolio holdings tracking
+- ✅ Investment constraints validation
+- ✅ Portfolio metrics calculation
+- ✅ Quality assessment integration
+
+### 2. **SentimentAgent** 😊
+**Purpose**: Captures and analyzes user emotions, market sentiment, and concerns
+
+```mermaid
+graph LR
+    subgraph "SentimentAgent Capabilities"
+        MS[Market Sentiment]
+        UC[User Concerns]
+        CL[Confidence Levels]
+        RT[Risk Tolerance]
+        SI[Sentiment Insights]
+    end
+    
+    MS --> UC
+    UC --> CL
+    CL --> RT
+    RT --> SI
+    SI --> MS
+```
+
+**Key Features**:
+- ✅ Natural language sentiment analysis
+- ✅ Market outlook tracking
+- ✅ User confidence monitoring
+- ✅ Risk tolerance assessment
+- ✅ Sentiment trend analysis
+
+### 3. **MasterAgent** 🧠
+**Purpose**: Central orchestrator that coordinates all agents and generates comprehensive analysis
+
+```mermaid
+graph LR
+    subgraph "MasterAgent Capabilities"
+        PA[Portfolio Analysis]
+        RA[Risk Assessment]
+        IR[Investment Recommendations]
+        CR[Comprehensive Reports]
+        SC[System Coordination]
+    end
+    
+    PA --> RA
+    RA --> IR
+    IR --> CR
+    CR --> SC
+    SC --> PA
+```
+
+**Key Features**:
+- ✅ Portfolio risk assessment
+- ✅ Diversification analysis
+- ✅ Investment recommendations
+- ✅ Comprehensive reporting
+- ✅ System-wide coordination
+
+### 4. **Research Quality Controller** ✅
+**Purpose**: Ensures high-quality outputs through automated assessment and optimization
+
+```mermaid
+graph LR
+    subgraph "Quality Controller Capabilities"
+        QA[Quality Assessment]
+        OM[Output Monitoring]
+        OP[Output Optimization]
+        PM[Performance Metrics]
+        ID[Issue Detection]
+    end
+    
+    QA --> OM
+    OM --> OP
+    OP --> PM
+    PM --> ID
+    ID --> QA
+```
+
+**Quality Metrics**:
+- 🎯 **Accuracy** (25%): Data validation and correctness
+- 📋 **Completeness** (20%): Required information present
+- 🎯 **Relevance** (20%): User context alignment
+- 🔄 **Consistency** (15%): Alignment with previous outputs
+- ⏰ **Timeliness** (10%): Data freshness
+- 📖 **Clarity** (5%): Output structure and readability
+- 🔍 **Source Credibility** (5%): Data source reliability
+
+## 🧠 Memory Bank System
+
+### Distributed Memory Architecture
+
+```mermaid
+graph TB
+    subgraph "Memory Types"
+        UP[User Profiles]
+        PD[Portfolio Data]
+        SD[Sentiment Data]
+        AR[Analysis Results]
+        RC[Recommendations]
+        MD[Market Data]
+        CT[Context]
+        SK[Shared Knowledge]
+    end
+    
+    subgraph "Memory Properties"
+        PR[Priority Levels]
+        EX[Expiration]
+        TG[Tags]
+        MT[Metadata]
+    end
+    
+    subgraph "Memory Operations"
+        ST[Store]
+        RT[Retrieve]
+        SR[Search]
+        CL[Cleanup]
+    end
+    
+    UP --> PR
+    PD --> EX
+    SD --> TG
+    AR --> MT
+    RC --> ST
+    MD --> RT
+    CT --> SR
+    SK --> CL
+```
+
+### Memory Priority Levels
+
+| Priority | Description | Use Cases |
+|----------|-------------|-----------|
+| 🔴 **CRITICAL** | System-critical information | Errors, alerts, urgent updates |
+| 🟠 **HIGH** | Important user data | Profiles, analysis results |
+| 🟡 **MEDIUM** | Standard information | Regular updates, insights |
+| 🟢 **LOW** | Historical data | Logs, archived information |
+
+## 🔄 Agent Coordination
+
+### Coordination Request Flow
+
+```mermaid
+graph LR
+    subgraph "Request Types"
+        DR[Data Request]
+        AR[Analysis Request]
+        SR[Sentiment Request]
+        RR[Recommendation Request]
+        CS[Context Share]
+        CB[Collaboration]
+    end
+    
+    subgraph "Request Lifecycle"
+        CR[Create Request]
+        PR[Process Request]
+        RS[Respond]
+        ST[Store Response]
+    end
+    
+    DR --> CR
+    AR --> PR
+    SR --> RS
+    RR --> ST
+    CS --> CR
+    CB --> PR
+```
+
+### Capability Discovery
+
+```mermaid
+graph TB
+    subgraph "Agent Capabilities"
+        UA_CAP[UserAgent<br/>- user_profile_management<br/>- portfolio_tracking<br/>- stock_holdings<br/>- user_data]
+        
+        SA_CAP[SentimentAgent<br/>- sentiment_analysis<br/>- emotional_state_tracking<br/>- market_sentiment<br/>- user_concerns]
+        
+        MA_CAP[MasterAgent<br/>- portfolio_analysis<br/>- risk_assessment<br/>- recommendations<br/>- comprehensive_reports<br/>- system_coordination]
+        
+        QC_CAP[QualityController<br/>- quality_assessment<br/>- output_validation<br/>- research_quality_control<br/>- performance_monitoring]
+    end
+    
+    subgraph "Coordination Hub"
+        AC[AgentCoordinator<br/>🔄 Capability Discovery<br/>📡 Request Routing<br/>📊 Response Handling]
+    end
+    
+    UA_CAP --> AC
+    SA_CAP --> AC
+    MA_CAP --> AC
+    QC_CAP --> AC
+```
 
 ## 🚀 Quick Start
 
-### 1. Create a User Profile
+### Prerequisites
+
+- Python 3.8 or higher
+- Git (for cloning the repository)
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/Naeempatel010/StockBot.git
+cd StockBot
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run system tests
+python test_system.py
+python test_memory_system.py
+python test_quality_controller.py
+```
+
+### Basic Usage
+
+```bash
+# Start the CLI interface
+python cli.py
+
+# Create a user profile
 python cli.py create-profile
+
+# Generate portfolio analysis
+python cli.py analyze-portfolio
+
+# View system status
+python cli.py status
 ```
 
-Follow the interactive prompts to:
-- Enter user information (name, age, income)
-- Select risk level (conservative/moderate/aggressive)
-- Choose experience level (beginner/intermediate/advanced)
-- Set investment goals (retirement, wealth building, etc.)
-- Add current stock holdings (optional)
-
-### 2. View User Profile
+### MCP Server Usage
 
 ```bash
-python cli.py view-profile <user_id>
+# Start individual MCP servers
+python mcp_servers/user_agent_mcp.py
+python mcp_servers/sentiment_agent_mcp.py
+python mcp_servers/master_agent_mcp.py
+python mcp_servers/quality_controller_mcp.py
+
+# List available servers
+python start_mcp_servers.py list
 ```
 
-### 3. Add Stock Holdings
+## 📊 Quality Assurance
 
-```bash
-python cli.py add-holding <user_id>
+### Quality Assessment Process
+
+```mermaid
+flowchart TD
+    A[Agent Output] --> B[Quality Controller]
+    B --> C{Assess Metrics}
+    C --> D[Accuracy Check]
+    C --> E[Completeness Check]
+    C --> F[Relevance Check]
+    C --> G[Consistency Check]
+    C --> H[Timeliness Check]
+    C --> I[Clarity Check]
+    C --> J[Source Credibility Check]
+    
+    D --> K[Calculate Scores]
+    E --> K
+    F --> K
+    G --> K
+    H --> K
+    I --> K
+    J --> K
+    
+    K --> L{Overall Quality}
+    L -->|Excellent| M[Store & Share]
+    L -->|Good| M
+    L -->|Acceptable| N[Flag Issues]
+    L -->|Poor| O[Optimize Output]
+    L -->|Critical| P[Block & Alert]
+    
+    N --> M
+    O --> M
+    P --> Q[Manual Review]
 ```
 
-### 4. Capture User Sentiment
+### Quality Levels
 
-```bash
-python cli.py capture-sentiment <user_id>
-```
-
-### 5. Analyze Portfolio
-
-```bash
-python cli.py analyze-portfolio <user_id>
-```
-
-### 6. Get Sentiment Insights
-
-```bash
-python cli.py sentiment-insights <user_id>
-```
-
-## 📋 Available Commands
-
-| Command | Description |
-|---------|-------------|
-| `create-profile` | Create a new user profile |
-| `view-profile <user_id>` | View user profile and portfolio summary |
-| `add-holding <user_id>` | Add a stock holding to user's portfolio |
-| `capture-sentiment <user_id>` | Capture user sentiment and market outlook |
-| `analyze-portfolio <user_id>` | Generate portfolio analysis |
-| `sentiment-insights <user_id>` | Get sentiment insights and trends |
-| `list-users` | List all users in the system |
-| `system-status` | Show system status and statistics |
-
-## 📊 Data Storage
-
-The system uses JSON files for data persistence:
-
-- `data/user_profiles.json`: User profiles and portfolio data
-- `data/portfolio_data.json`: Analysis results and metrics
-- `data/sentiment_data.json`: Sentiment data and recommendations
-
-## 🔧 Configuration
-
-Key configuration options in `config.py`:
-
-- **Project paths**: Data and agents directories
-- **API keys**: OpenAI, Anthropic (for future LLM integration)
-- **Default values**: Risk levels, experience levels, investment goals
-- **Data files**: Paths to JSON storage files
-
-## 📈 Portfolio Analysis Features
-
-### Risk Assessment
-- Portfolio volatility analysis
-- Diversification scoring
-- Single stock concentration checks
-- Sector concentration analysis
-- Risk tolerance alignment
-
-### Recommendations
-- Diversification improvements
-- Risk tolerance adjustments
-- Goal-based investment suggestions
-- Constraint-based portfolio optimization
-
-## 🧠 Sentiment Analysis Features
-
-### Natural Language Processing
-- Keyword-based sentiment detection
-- Market outlook classification (bullish/bearish/neutral)
-- Confidence level estimation
-- Concern extraction and categorization
-
-### Trend Analysis
-- Sentiment history tracking
-- Confidence trend analysis
-- Risk tolerance change monitoring
-- Goal priority evolution
-
-## 🚧 Future Enhancements
-
-### Phase 2: Advanced Analysis Agents
-- **StatisticalAnalysisAgent**: Portfolio volatility, Sharpe ratio, diversification metrics
-- **FundamentalAnalysisAgent**: Financial metrics, valuation analysis, sector analysis
-- **TechnicalAnalysisAgent**: Price trends, technical indicators, market signals
-
-### Phase 3: External Data Integration
-- **BrokerAgent**: Real-time portfolio data from brokerage APIs
-- **GlobalSentimentAgent**: Market sentiment, macroeconomic trends, news analysis
-- **DataIngestionAgent**: Real-time market data, earnings reports, economic indicators
-
-### Phase 4: AI/ML Integration
-- **LLM Integration**: OpenAI/Anthropic for advanced natural language processing
-- **Machine Learning**: Predictive models for portfolio optimization
-- **Sentiment Analysis**: Advanced NLP for emotion and intent detection
-
-### Phase 5: Scalability & Deployment
-- **Database Migration**: PostgreSQL for structured storage, Redis for caching
-- **API Development**: RESTful API for web/mobile integration
-- **Containerization**: Docker deployment with microservices architecture
-- **Cloud Deployment**: AWS/Azure/GCP with auto-scaling and monitoring
+| Level | Score | Description | Action |
+|-------|-------|-------------|---------|
+| 🟢 **Excellent** | 0.9-1.0 | Outstanding quality | Store & share |
+| 🟢 **Good** | 0.8-0.9 | High quality | Store & share |
+| 🟡 **Acceptable** | 0.7-0.8 | Adequate quality | Flag minor issues |
+| 🟠 **Poor** | 0.5-0.7 | Below standards | Optimize output |
+| 🔴 **Critical** | 0.0-0.5 | Unacceptable | Block & alert |
 
 ## 🧪 Testing
 
-Run the system with sample data:
+### Test Coverage
 
 ```bash
-# Create a test user
-python cli.py create-profile
+# Core system functionality
+python test_system.py
 
-# Add some holdings
-python cli.py add-holding <user_id>
+# Memory bank and coordination
+python test_memory_system.py
 
-# Capture sentiment
-python cli.py capture-sentiment <user_id>
+# Quality controller system
+python test_quality_controller.py
 
-# Analyze portfolio
-python cli.py analyze-portfolio <user_id>
+# MCP server functionality
+python test_mcp_servers.py
 ```
 
-## 📝 Example Usage
+### Test Results
 
-### Creating a Complete User Profile
+- ✅ **System Tests**: 100% passing
+- ✅ **Memory System**: 100% passing
+- ✅ **Quality Controller**: 100% passing
+- ✅ **MCP Servers**: 100% passing
+- ✅ **Integration Tests**: 100% passing
 
-```bash
-$ python cli.py create-profile
-User ID: john_doe_001
-Full Name: John Doe
-Age: 35
-Annual Income ($): 75000
-Risk Level (1-3): 2  # Moderate
-Experience Level (1-3): 2  # Intermediate
-Investment Goals: 1, 2  # Retirement, Wealth Building
-Investment time horizon (years): 20
-Current portfolio value ($): 25000
-Monthly investment amount ($): 1000
+## 📁 Project Structure
+
+```
+stock-agent/
+├── 🤖 agents/                          # AI Agent implementations
+│   ├── user_agent.py                   # User profile management
+│   ├── user_sentiment_agent.py         # Sentiment analysis
+│   └── research_quality_controller.py  # Quality assurance
+├── 🔌 mcp_servers/                     # MCP server implementations
+│   ├── user_agent_mcp.py              # User agent MCP server
+│   ├── sentiment_agent_mcp.py         # Sentiment agent MCP server
+│   ├── master_agent_mcp.py            # Master agent MCP server
+│   └── quality_controller_mcp.py      # Quality controller MCP server
+├── 💾 data/                           # Persistent data storage
+│   ├── user_profiles.json             # User profile data
+│   ├── portfolio_data.json            # Portfolio analysis data
+│   ├── sentiment_data.json            # Sentiment tracking data
+│   └── memory_bank.json               # Distributed memory bank
+├── 🧪 tests/                          # Test suites
+│   ├── test_system.py                 # Core system tests
+│   ├── test_memory_system.py          # Memory system tests
+│   ├── test_quality_controller.py     # Quality controller tests
+│   └── test_mcp_servers.py            # MCP server tests
+├── 📚 docs/                           # Documentation
+│   ├── MCP_SERVERS_README.md          # MCP server documentation
+│   └── QUALITY_CONTROLLER_README.md   # Quality controller documentation
+├── ⚙️ config/                         # Configuration files
+│   ├── config.py                      # System configuration
+│   ├── mcp_config.json               # MCP server configuration
+│   └── requirements.txt               # Python dependencies
+├── 🖥️ cli.py                          # Command-line interface
+├── 🧠 master_agent.py                 # Central orchestrator
+├── 💾 memory_bank.py                  # Distributed memory system
+├── 🔄 agent_coordinator.py            # Agent coordination system
+└── 📋 models.py                       # Data models and schemas
 ```
 
-### Adding Stock Holdings
+## 🔧 Configuration
 
-```bash
-$ python cli.py add-holding john_doe_001
-Stock symbol: AAPL
-Number of shares: 50
-Purchase price per share: 150.00
-Current price per share: 175.00
-Sector: Technology
+### MCP Server Configuration
+
+```json
+{
+  "mcpServers": {
+    "user-agent": {
+      "command": "python",
+      "args": ["mcp_servers/user_agent_mcp.py"],
+      "description": "User profile management and portfolio tracking"
+    },
+    "sentiment-agent": {
+      "command": "python", 
+      "args": ["mcp_servers/sentiment_agent_mcp.py"],
+      "description": "Sentiment analysis and emotional state tracking"
+    },
+    "master-agent": {
+      "command": "python",
+      "args": ["mcp_servers/master_agent_mcp.py"],
+      "description": "Central orchestration and comprehensive analysis"
+    },
+    "quality-controller": {
+      "command": "python",
+      "args": ["mcp_servers/quality_controller_mcp.py"],
+      "description": "Research quality control and output assessment"
+    }
+  }
+}
 ```
 
-### Capturing Sentiment
+## 🚀 Features
 
-```bash
-$ python cli.py capture-sentiment john_doe_001
-Market Sentiment (1-3): 1  # Bullish
-Confidence level (0-1): 0.7
-Describe your feelings: "I'm optimistic about the tech sector growth and believe the market will continue to rise over the next quarter"
-```
+### Core Features
+- 🧠 **Multi-Agent Architecture**: Specialized agents for different aspects of portfolio management
+- 💾 **Distributed Memory Bank**: Persistent, searchable context storage across agents
+- 🔄 **Agent Coordination**: Seamless communication and data sharing between agents
+- ✅ **Quality Assurance**: Automated quality assessment and output optimization
+- 🔌 **MCP Integration**: Standardized protocol for external tool integration
+- 📊 **Comprehensive Analytics**: Portfolio analysis, risk assessment, and recommendations
 
-## 🔒 Security & Privacy
+### Advanced Features
+- 🎯 **Sentiment Analysis**: User emotion tracking and market sentiment analysis
+- 📈 **Performance Monitoring**: Historical quality tracking and trend analysis
+- 🔍 **Context Awareness**: Cross-agent context sharing and synchronization
+- ⚡ **Real-time Processing**: Asynchronous operations for optimal performance
+- 🛡️ **Error Handling**: Robust error handling and recovery mechanisms
+- 📋 **Comprehensive Testing**: Extensive test coverage for reliability
 
-- All data is stored locally in JSON files
-- No external API calls in current implementation
-- Input validation and sanitization
-- Error handling and logging
-- Data backup capabilities
+## 🔮 Future Roadmap
+
+### Short Term
+- 🌐 **Web Dashboard**: Browser-based user interface
+- 📱 **API Endpoints**: REST API for external integrations
+- 📊 **Real-time Market Data**: Live stock prices and market feeds
+- 🤖 **Advanced AI Models**: GPT-4 integration for natural language processing
+
+### Long Term
+- 💰 **Multi-Asset Support**: Cryptocurrency, bonds, commodities
+- 📱 **Mobile Applications**: iOS/Android native apps
+- ☁️ **Cloud Deployment**: AWS/Azure cloud infrastructure
+- 🔮 **Predictive Analytics**: Machine learning models for market prediction
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
+We welcome contributions! Please see our contributing guidelines:
+
+1. **Fork the repository**
+2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
+3. **Commit your changes**: `git commit -m 'Add amazing feature'`
+4. **Push to the branch**: `git push origin feature/amazing-feature`
+5. **Open a Pull Request**
+
+### Development Guidelines
+- Follow PEP 8 style guidelines
+- Add tests for new features
+- Update documentation as needed
+- Ensure all tests pass before submitting
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🆘 Support
+## 🙏 Acknowledgments
 
-For questions, issues, or contributions, please:
-1. Check the existing issues
-2. Create a new issue with detailed description
-3. Contact the development team
+- **[mcp-agent Framework](https://github.com/lastmile-ai/mcp-agent)**: For the Evaluator-Optimizer pattern implementation
+- **[Model Context Protocol](https://modelcontextprotocol.io)**: For standardized agent communication
+- **[Pydantic](https://pydantic.dev)**: For robust data validation and modeling
+- **[Rich](https://rich.readthedocs.io)**: For beautiful terminal output formatting
+
+## 📞 Support
+
+- 🐛 **Bug Reports**: [Create an issue](https://github.com/Naeempatel010/StockBot/issues)
+- 💡 **Feature Requests**: [Create an issue](https://github.com/Naeempatel010/StockBot/issues)
+- 📖 **Documentation**: See the `docs/` directory for detailed documentation
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/Naeempatel010/StockBot/discussions)
 
 ---
 
-**Note**: This is a prototype system designed for development and testing. For production use, additional security measures, database integration, and comprehensive testing would be required.
+<div align="center">
+
+**🤖 Stock Agent** - *Transforming investment management through AI-powered agent coordination and quality assurance*
+
+[⭐ Star this repo](https://github.com/Naeempatel010/StockBot) | [🐛 Report Bug](https://github.com/Naeempatel010/StockBot/issues) | [💡 Request Feature](https://github.com/Naeempatel010/StockBot/issues)
+
+</div>

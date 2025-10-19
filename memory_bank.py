@@ -10,7 +10,7 @@ from pathlib import Path
 from dataclasses import dataclass, asdict
 from enum import Enum
 
-from config import DATA_DIR
+from config.config import DATA_DIR
 
 
 class MemoryType(str, Enum):

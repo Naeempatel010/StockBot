@@ -10,7 +10,7 @@ from pathlib import Path
 
 from agents.user_agent import UserAgent
 from models import UserProfile, UserSentiment, AnalysisResult, Recommendation
-from config import (
+from config.config import (
     USER_PROFILES_FILE, PORTFOLIO_DATA_FILE, SENTIMENT_DATA_FILE,
     DATA_DIR
 )

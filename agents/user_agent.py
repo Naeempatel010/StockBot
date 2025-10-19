@@ -11,7 +11,7 @@ from models import (
     UserProfile, StockHolding, PortfolioConstraints, 
     RiskLevel, ExperienceLevel, InvestmentGoal
 )
-from config import USER_PROFILES_FILE
+from config.config import USER_PROFILES_FILE
 from memory_bank import MemoryBank, MemoryType, MemoryPriority
 from agent_coordinator import AgentCoordinator, CoordinationRequestType
 from agents.research_quality_controller import ResearchQualityController
