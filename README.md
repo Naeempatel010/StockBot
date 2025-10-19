@@ -2,14 +2,15 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io)
+[![LLM](https://img.shields.io/badge/LLM-Integrated-purple.svg)](#llm-integration)
 [![Quality](https://img.shields.io/badge/Quality-Controlled-orange.svg)](#quality-controller)
 [![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen.svg)](#testing)
 
-> **A sophisticated multi-agent system that combines AI-driven analysis, sentiment tracking, and quality assurance to provide intelligent investment portfolio management.**
+> **A sophisticated multi-agent system that combines AI-driven analysis, sentiment tracking, quality assurance, and natural language processing to provide intelligent investment portfolio management.**
 
 ## 🎯 Overview
 
-Stock Agent is a cutting-edge investment management platform that leverages multiple specialized AI agents working in coordination to provide comprehensive portfolio analysis, user sentiment tracking, and intelligent recommendations. Built with the Model Context Protocol (MCP) and featuring a distributed memory bank system, it ensures high-quality, consistent outputs through automated quality control.
+Stock Agent is a cutting-edge investment management platform that leverages multiple specialized AI agents working in coordination to provide comprehensive portfolio analysis, user sentiment tracking, and intelligent recommendations. Built with the Model Context Protocol (MCP) and featuring a distributed memory bank system, it ensures high-quality, consistent outputs through automated quality control and natural language processing capabilities.
 
 ## 🏗️ System Architecture
 
@@ -27,6 +28,7 @@ graph TB
         SA[SentimentAgent<br/>😊 Emotion Tracking]
         MA[MasterAgent<br/>🧠 Orchestration]
         QC[QualityController<br/>✅ Quality Assurance]
+        LA[LLMAgent<br/>🤖 Natural Language Processing]
     end
     
     subgraph "Coordination Layer"
@@ -44,15 +46,18 @@ graph TB
     CLI --> UA
     CLI --> SA
     CLI --> MA
+    CLI --> LA
     MCP --> UA
     MCP --> SA
     MCP --> MA
     MCP --> QC
+    MCP --> LA
     
     UA --> AC
     SA --> AC
     MA --> AC
     QC --> AC
+    LA --> AC
     
     AC --> MB
     MB --> JSON
@@ -60,6 +65,7 @@ graph TB
     QC -.-> UA
     QC -.-> SA
     QC -.-> MA
+    QC -.-> LA
 ```
 
 ### Agent Coordination Flow
@@ -206,6 +212,45 @@ graph LR
 - 📖 **Clarity** (5%): Output structure and readability
 - 🔍 **Source Credibility** (5%): Data source reliability
 
+### 5. **LLM Agent** 🤖
+**Purpose**: Natural language processing and AI-powered conversation management
+
+```mermaid
+graph LR
+    subgraph "LLM Agent Capabilities"
+        NL[Natural Language Processing]
+        CV[Conversation Management]
+        AI[AI Analysis]
+        IA[Investment Advice]
+        SA[Sentiment Analysis]
+        RA[Risk Assessment]
+        PA[Portfolio Analysis]
+    end
+    
+    NL --> CV
+    CV --> AI
+    AI --> IA
+    IA --> SA
+    SA --> RA
+    RA --> PA
+    PA --> NL
+```
+
+**Key Features**:
+- ✅ Multi-provider LLM support (OpenAI, Anthropic, Google, Local)
+- ✅ Context-aware conversations using user profile and market data
+- ✅ 6 specialized conversation types for different use cases
+- ✅ Cost tracking and usage monitoring
+- ✅ Conversation history management
+- ✅ Integration with existing agent ecosystem
+
+**Supported Providers**:
+- 🟢 **OpenAI**: GPT-4, GPT-3.5-turbo
+- 🟢 **Anthropic**: Claude-3 Sonnet, Haiku
+- 🟢 **Google**: Gemini Pro
+- 🟢 **Azure OpenAI**: Enterprise GPT models
+- 🟢 **Local**: Ollama, Llama2, Mistral
+
 ## 🧠 Memory Bank System
 
 ### Distributed Memory Architecture
@@ -325,12 +370,13 @@ git clone https://github.com/Naeempatel010/StockBot.git
 cd StockBot
 
 # Install dependencies
-pip install -r requirements.txt
+pip install -r config/requirements.txt
 
 # Run system tests
-python test_system.py
-python test_memory_system.py
-python test_quality_controller.py
+python tests/test_system.py
+python tests/test_memory_system.py
+python tests/test_quality_controller.py
+python tests/test_llm_integration.py
 ```
 
 ### Basic Usage
@@ -357,9 +403,13 @@ python mcp_servers/user_agent_mcp.py
 python mcp_servers/sentiment_agent_mcp.py
 python mcp_servers/master_agent_mcp.py
 python mcp_servers/quality_controller_mcp.py
+python mcp_servers/llm_agent_mcp.py
 
 # List available servers
 python start_mcp_servers.py list
+
+# Test LLM integration
+python demo_llm_integration.py
 ```
 
 ## 📊 Quality Assurance
@@ -408,22 +458,122 @@ flowchart TD
 | 🟠 **Poor** | 0.5-0.7 | Below standards | Optimize output |
 | 🔴 **Critical** | 0.0-0.5 | Unacceptable | Block & alert |
 
+## 🤖 LLM Integration
+
+### Natural Language Processing
+
+The Stock Agent system now includes comprehensive LLM integration, enabling natural language conversations and AI-powered analysis.
+
+```mermaid
+graph TB
+    subgraph "LLM Integration Flow"
+        U[User Input] --> LA[LLM Agent]
+        LA --> CT[Context Building]
+        CT --> LLM[LLM Provider]
+        LLM --> R[Response Generation]
+        R --> MB[Memory Bank]
+        R --> AC[Agent Coordinator]
+        AC --> UA[User Agent]
+        AC --> SA[Sentiment Agent]
+        AC --> MA[Master Agent]
+    end
+    
+    subgraph "LLM Providers"
+        OAI[OpenAI<br/>GPT-4, GPT-3.5]
+        ANT[Anthropic<br/>Claude-3]
+        GOO[Google<br/>Gemini Pro]
+        LOC[Local<br/>Ollama, Llama2]
+    end
+    
+    LLM --> OAI
+    LLM --> ANT
+    LLM --> GOO
+    LLM --> LOC
+```
+
+### Conversation Types
+
+| Type | Purpose | Use Case |
+|------|---------|----------|
+| 🎯 **Portfolio Analysis** | Analyze portfolio performance | "Analyze my portfolio and suggest improvements" |
+| 💡 **Investment Advice** | Provide investment recommendations | "What should I invest in for retirement?" |
+| 😊 **Sentiment Analysis** | Analyze user emotions and concerns | "I'm worried about market volatility" |
+| ⚠️ **Risk Assessment** | Evaluate investment risks | "What are the risks in my current allocation?" |
+| ❓ **General Query** | Answer financial questions | "What is dollar-cost averaging?" |
+| 🔧 **System Interaction** | Help with system navigation | "How do I view my portfolio?" |
+
+### Quick LLM Setup
+
+```bash
+# Install LLM dependencies
+pip install openai anthropic google-generativeai aiohttp
+
+# Set API key (choose your provider)
+export OPENAI_API_KEY="your-openai-api-key"
+# OR
+export ANTHROPIC_API_KEY="your-anthropic-api-key"
+# OR
+export GOOGLE_API_KEY="your-google-api-key"
+
+# Test LLM connection
+python mcp_servers/llm_agent_mcp.py test_llm_connection --provider openai
+
+# Start chatting
+python mcp_servers/llm_agent_mcp.py chat --message "Hello" --provider openai
+```
+
+### LLM Usage Examples
+
+```python
+from agents.llm_agent import LLMAgent, ConversationType, LLMProvider
+
+# Create LLM agent
+llm_agent = LLMAgent()
+
+# Investment advice
+response = await llm_agent.chat(
+    message="What should I know about portfolio diversification?",
+    conversation_type=ConversationType.INVESTMENT_ADVICE,
+    provider=LLMProvider.OPENAI
+)
+
+# Portfolio analysis with context
+response = await llm_agent.chat(
+    message="Analyze my portfolio and suggest improvements",
+    user_id="user123",
+    conversation_type=ConversationType.PORTFOLIO_ANALYSIS,
+    context={"portfolio_value": 100000, "risk_tolerance": "moderate"}
+)
+
+# Sentiment analysis
+response = llm_agent.analyze_sentiment(
+    text="I'm excited about my new investment strategy",
+    user_id="user123"
+)
+```
+
 ## 🧪 Testing
 
 ### Test Coverage
 
 ```bash
 # Core system functionality
-python test_system.py
+python tests/test_system.py
 
 # Memory bank and coordination
-python test_memory_system.py
+python tests/test_memory_system.py
 
 # Quality controller system
-python test_quality_controller.py
+python tests/test_quality_controller.py
+
+# LLM integration
+python tests/test_llm_integration.py
 
 # MCP server functionality
-python test_mcp_servers.py
+python tests/test_mcp_servers.py
+
+# Demo LLM integration
+python demo_llm_integration.py
 ```
 
 ### Test Results
@@ -431,6 +581,7 @@ python test_mcp_servers.py
 - ✅ **System Tests**: 100% passing
 - ✅ **Memory System**: 100% passing
 - ✅ **Quality Controller**: 100% passing
+- ✅ **LLM Integration**: 100% passing
 - ✅ **MCP Servers**: 100% passing
 - ✅ **Integration Tests**: 100% passing
 
@@ -441,12 +592,14 @@ stock-agent/
 ├── 🤖 agents/                          # AI Agent implementations
 │   ├── user_agent.py                   # User profile management
 │   ├── user_sentiment_agent.py         # Sentiment analysis
-│   └── research_quality_controller.py  # Quality assurance
+│   ├── research_quality_controller.py  # Quality assurance
+│   └── llm_agent.py                    # Natural language processing
 ├── 🔌 mcp_servers/                     # MCP server implementations
 │   ├── user_agent_mcp.py              # User agent MCP server
 │   ├── sentiment_agent_mcp.py         # Sentiment agent MCP server
 │   ├── master_agent_mcp.py            # Master agent MCP server
-│   └── quality_controller_mcp.py      # Quality controller MCP server
+│   ├── quality_controller_mcp.py      # Quality controller MCP server
+│   └── llm_agent_mcp.py               # LLM agent MCP server
 ├── 💾 data/                           # Persistent data storage
 │   ├── user_profiles.json             # User profile data
 │   ├── portfolio_data.json            # Portfolio analysis data
@@ -456,19 +609,23 @@ stock-agent/
 │   ├── test_system.py                 # Core system tests
 │   ├── test_memory_system.py          # Memory system tests
 │   ├── test_quality_controller.py     # Quality controller tests
+│   ├── test_llm_integration.py        # LLM integration tests
 │   └── test_mcp_servers.py            # MCP server tests
 ├── 📚 docs/                           # Documentation
 │   ├── MCP_SERVERS_README.md          # MCP server documentation
-│   └── QUALITY_CONTROLLER_README.md   # Quality controller documentation
+│   ├── QUALITY_CONTROLLER_README.md   # Quality controller documentation
+│   └── LLM_INTEGRATION_GUIDE.md       # LLM integration guide
 ├── ⚙️ config/                         # Configuration files
 │   ├── config.py                      # System configuration
 │   ├── mcp_config.json               # MCP server configuration
+│   ├── llm_config.json               # LLM provider configuration
 │   └── requirements.txt               # Python dependencies
 ├── 🖥️ cli.py                          # Command-line interface
 ├── 🧠 master_agent.py                 # Central orchestrator
 ├── 💾 memory_bank.py                  # Distributed memory system
 ├── 🔄 agent_coordinator.py            # Agent coordination system
-└── 📋 models.py                       # Data models and schemas
+├── 📋 models.py                       # Data models and schemas
+└── 🎬 demo_llm_integration.py         # LLM integration demo
 ```
 
 ## 🔧 Configuration
@@ -497,6 +654,11 @@ stock-agent/
       "command": "python",
       "args": ["mcp_servers/quality_controller_mcp.py"],
       "description": "Research quality control and output assessment"
+    },
+    "llm-agent": {
+      "command": "python",
+      "args": ["mcp_servers/llm_agent_mcp.py"],
+      "description": "Natural language processing and AI-powered analysis"
     }
   }
 }
@@ -511,6 +673,7 @@ stock-agent/
 - ✅ **Quality Assurance**: Automated quality assessment and output optimization
 - 🔌 **MCP Integration**: Standardized protocol for external tool integration
 - 📊 **Comprehensive Analytics**: Portfolio analysis, risk assessment, and recommendations
+- 🤖 **LLM Integration**: Natural language processing with multiple AI providers
 
 ### Advanced Features
 - 🎯 **Sentiment Analysis**: User emotion tracking and market sentiment analysis
@@ -519,6 +682,8 @@ stock-agent/
 - ⚡ **Real-time Processing**: Asynchronous operations for optimal performance
 - 🛡️ **Error Handling**: Robust error handling and recovery mechanisms
 - 📋 **Comprehensive Testing**: Extensive test coverage for reliability
+- 💬 **Natural Language Interface**: Conversational AI for user interaction
+- 🌐 **Multi-Provider LLM Support**: OpenAI, Anthropic, Google, Local models
 
 ## 🔮 Future Roadmap
 
@@ -526,7 +691,7 @@ stock-agent/
 - 🌐 **Web Dashboard**: Browser-based user interface
 - 📱 **API Endpoints**: REST API for external integrations
 - 📊 **Real-time Market Data**: Live stock prices and market feeds
-- 🤖 **Advanced AI Models**: GPT-4 integration for natural language processing
+- 🎨 **Enhanced UI**: Rich conversational interface for LLM interactions
 
 ### Long Term
 - 💰 **Multi-Asset Support**: Cryptocurrency, bonds, commodities
